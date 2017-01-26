@@ -7,3 +7,4 @@ Class diagram for chat application:
 A user first creates an account and add friends through either email or phone number.User creates different groups and add people into it and send messages and images.User can also chat with different friends and can share images, videos and their current location also. 
 
 ![](https://github.com/sindhumudireddy16/Lab-assignment-1/blob/master/Documentation/images/analytics%20graph%20diagram.PNG)
+https://github.com/sindhumudireddy16/Lab-assignment-1/blob/master/Documentation/images/graph.PNG
