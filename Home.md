@@ -8,3 +8,4 @@ A user first creates an account and add friends through either email or phone nu
 
 ![](https://github.com/sindhumudireddy16/Lab-assignment-1/blob/master/Documentation/images/analytics%20graph%20diagram.PNG)
 https://github.com/sindhumudireddy16/Lab-assignment-1/blob/master/Documentation/images/graph.PNG
+https://github.com/sindhumudireddy16/Lab-assignment-1/blob/master/Documentation/images/lab%20assignment-1.PNG
